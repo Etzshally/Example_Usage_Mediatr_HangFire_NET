@@ -1,0 +1,22 @@
+@MH_HostAddress = http://localhost:5021
+
+GET {{MH_HostAddress}}/
+Accept: application/json
+
+###
+
+POST {{MH_HostAddress}}/api/User
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "MAX MAX",
+  "age": 28,
+  "email": "max.max@example.com",
+  "userRole": 1
+}
+
+###
+
+GET {{MH_HostAddress}}/api/User/lookup?id=f1766e32-d521-4665-a0eb-5c642a756008
+Accept: application/json
